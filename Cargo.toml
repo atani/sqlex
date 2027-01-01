@@ -8,7 +8,7 @@ repository = "https://github.com/atani/sqlex"
 
 [dependencies]
 # SQL parser
-sqlparser = "0.63"
+sqlparser = "0.64"
 
 # CLI
 clap = { version = "4", features = ["derive"] }
@@ -21,7 +21,7 @@ thiserror = "2"
 anyhow = "1"
 
 # File traversal
-walkdir = "2"
+walkdir = "3"
 
 # Diff generation
 similar = "3"
